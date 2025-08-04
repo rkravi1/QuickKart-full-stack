@@ -1,0 +1,1 @@
+# QuickKar-full-stack
